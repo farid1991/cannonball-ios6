@@ -1,0 +1,9 @@
+Package: com.cannonball.ios6
+Name: Cannonball (OutRun Engine)
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Enhanced OutRun arcade engine (Cannonball djyt/cannonball) ported to 32-bit iOS 6 with OpenGL ES and CoreAudio.
+Maintainer: Farid Irwan
+Author: Farid Irwan
+Section: Games

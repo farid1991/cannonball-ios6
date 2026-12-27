@@ -1,0 +1,10 @@
+// Compat shim: iOS 6 SDK's libstdc++ (GCC 4.2) has no <cstdint>.
+#ifndef CB_COMPAT_CSTDINT
+#define CB_COMPAT_CSTDINT
+#include <stdint.h>
+namespace std {
+using ::int8_t;   using ::int16_t;   using ::int32_t;   using ::int64_t;
+using ::uint8_t;  using ::uint16_t;  using ::uint32_t;  using ::uint64_t;
+using ::intptr_t; using ::uintptr_t;
+}
+#endif

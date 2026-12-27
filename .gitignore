@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------------------
+# Cannonball iOS 6 builder
+# Only our own files are tracked. Upstream Cannonball is cloned and synced
+# into the tree by build_ios6.sh on every build, so it must not be committed.
+# ---------------------------------------------------------------------------
+
+# Upstream clone and the sources copied out of it
+/cannonball-upstream/
+/src/main/engine/
+/src/main/frontend/
+/src/main/hwaudio/
+/src/main/hwvideo/
+/src/main/directx/
+/src/main/*.cpp
+/src/main/*.hpp
+/res/*.bin
+
+# Boost headers downloaded by build_ios6.sh
+/.boost/
+
+# Theos build output
+/.theos/
+/obj/
+/packages/
+*.deb
+*.ipa
+
+# Logs and patch leftovers
+*.log
+*.orig
+*.rej
+
+# ROMs must never be committed (copyrighted, supplied by the user)
+/roms/
+epr-*
+mpr-*
+opr-*
+outrun.zip
+outrun*.zip
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/

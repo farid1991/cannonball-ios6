@@ -1,0 +1,9 @@
+// Compat shim: iOS 6 SDK's libstdc++ (GCC 4.2) has no <unordered_map>. Map onto Boost.
+#ifndef CB_COMPAT_UNORDERED_MAP
+#define CB_COMPAT_UNORDERED_MAP
+#include <boost/unordered_map.hpp>
+namespace std {
+using boost::unordered_map;
+using boost::unordered_multimap;
+}
+#endif

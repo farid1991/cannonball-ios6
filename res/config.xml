@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <data>
+        <rompath>/var/mobile/Media/Cannonball/roms/</rompath>
+        <savepath>Documents/</savepath>
+    </data>
+    <video>
+        <mode>2</mode>
+        <window>
+            <scale>1</scale>
+        </window>
+        <scanlines>0</scanlines>
+        <fps>2</fps>
+        <fps_counter>0</fps_counter>
+        <widescreen>1</widescreen>
+        <hires>1</hires>
+    </video>
+    <sound>
+        <enable>1</enable>
+        <rate>44100</rate>
+        <advertise>1</advertise>
+        <preview>1</preview>
+        <fix_samples>1</fix_samples>
+    </sound>
+    <engine>
+        <dip>
+            <time>1</time>
+            <traffic>1</traffic>
+            <freeplay>1</freeplay>
+        </dip>
+        <level_objects>1</level_objects>
+        <prototype>0</prototype>
+        <fix_bugs>1</fix_bugs>
+        <fix_timer>0</fix_timer>
+    </engine>
+</config>

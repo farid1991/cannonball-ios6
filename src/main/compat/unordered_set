@@ -1,0 +1,9 @@
+// Compat shim: iOS 6 SDK's libstdc++ (GCC 4.2) has no <unordered_set>. Map onto Boost.
+#ifndef CB_COMPAT_UNORDERED_SET
+#define CB_COMPAT_UNORDERED_SET
+#include <boost/unordered_set.hpp>
+namespace std {
+using boost::unordered_set;
+using boost::unordered_multiset;
+}
+#endif
